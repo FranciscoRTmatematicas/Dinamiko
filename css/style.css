@@ -250,7 +250,7 @@ nav .wrap{
   color:var(--sage-700); font-size:clamp(1.1rem,2vw,1.35rem); max-width:38ch; margin-bottom:22px;
 }
 .pillars > .wrap > p.lede{ color:var(--ink-soft); max-width:60ch; margin-bottom:56px; font-size:1.02rem; }
-.pillar-grid{ display:grid; grid-template-columns:repeat(4,1fr); gap:22px; }
+.pillar-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:22px; }
 .pillar-icon{ width:32px; height:32px; margin-bottom:20px; color:var(--sage-700); }
 #academia .pillar-icon{ color:var(--navy-600); }
 .pillar-card{
@@ -410,9 +410,6 @@ footer .wrap{
 }
 footer p{ margin:0; font-size:0.82rem; color:var(--ink-soft); }
 
-@media (max-width: 1000px){
-  .pillar-grid{ grid-template-columns:1fr 1fr; }
-}
 @media (max-width: 860px){
   .pillar-grid{ grid-template-columns:1fr; }
   .hab-layout{ grid-template-columns:1fr; }
