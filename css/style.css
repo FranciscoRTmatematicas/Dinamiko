@@ -309,6 +309,13 @@ nav .wrap{
 }
 .pf-strip{ display:grid; grid-template-columns:1fr 1fr; gap:2px; margin-top:2px; }
 .pf-strip .pf-photo{ aspect-ratio:1/1; }
+.pf-badge{
+  position:absolute; bottom:10px; right:10px;
+  background:#fff; border-radius:3px; padding:4px 6px;
+  box-shadow:0 2px 8px rgba(0,0,0,0.35);
+  max-width:44%;
+}
+.pf-badge img{ width:100%; height:auto; object-fit:contain; display:block; }
 .pf-body{ padding:26px 24px 28px; flex-grow:1; display:flex; flex-direction:column; }
 .pf-tag{
   font-family:'IBM Plex Mono', monospace; font-size:0.7rem; letter-spacing:0.1em; text-transform:uppercase;
