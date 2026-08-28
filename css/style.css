@@ -4,7 +4,7 @@
   --sage-mist:#E6EEDD;    /* pale sage-tinted ground */
   --sage-500:#7E9C6E;     /* primary accent (buttons) */
   --sage-700:#44603D;     /* deep sage: text links, Aulas Verdes track, bold block */
-  --navy-600:#3C5478;     /* secondary accent: Academia/empresas track */
+  --navy-600:#3C5478;     /* secondary accent: Semilla/empresas track */
   --spark:#CBE1A3;        /* light accent, used on the dark sage block */
   --ink:#26241F;          /* body text */
   --ink-soft: rgba(38,36,31,0.72);
@@ -288,7 +288,7 @@ nav .wrap{
 .pillars > .wrap > p.lede{ color:var(--ink-soft); max-width:60ch; margin-bottom:56px; font-size:1.02rem; }
 .pillar-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:22px; }
 .pillar-icon{ width:32px; height:32px; margin-bottom:20px; color:var(--sage-700); }
-#academia .pillar-icon{ color:var(--navy-600); }
+#semilla .pillar-icon{ color:var(--navy-600); }
 .pillar-card{
   background:rgba(38,36,31,0.03);
   border:1px solid var(--paper-line);
@@ -312,7 +312,7 @@ nav .wrap{
   font-size:0.66rem; letter-spacing:0.1em; text-transform:uppercase;
   color:var(--sage-700); margin-bottom:14px; display:block;
 }
-#academia .pillar-tag{ color:var(--navy-600); }
+#semilla .pillar-tag{ color:var(--navy-600); }
 .pillar-card h3{ font-size:1.32rem; margin-bottom:12px; line-height:1.25; }
 .pillar-card p{ color:var(--ink-soft); font-size:0.9rem; margin-bottom:20px; flex-grow:1; }
 .pillar-card .btn-ghost{ font-size:0.76rem; padding:0 16px; align-self:flex-start; }
@@ -342,7 +342,7 @@ nav .wrap{
 .lead-form input:focus{ outline:2px solid var(--spark); outline-offset:2px; border-color:transparent; }
 .lead-form .btn-solid{ flex-shrink:0; border:none; cursor:pointer; }
 
-/* ---------- HABILIDADES (metodo academia) ---------- */
+/* ---------- HABILIDADES (metodo Semilla) ---------- */
 .habilidades{ background:var(--sage-mist); padding:96px 0; }
 .habilidades .eyebrow{ display:block; margin-bottom:10px; }
 .habilidades h2{ font-size:clamp(1.8rem,3.4vw,2.5rem); max-width:20ch; margin-bottom:16px; }
