@@ -94,6 +94,15 @@ nav .wrap{
   margin:18px 0 22px;
   color:var(--ink);
 }
+.hero-tagline{
+  font-family:'Fraunces', serif;
+  font-style:italic;
+  font-weight:500;
+  color:var(--sage-700);
+  font-size:1.05rem;
+  max-width:44ch;
+  margin:0 0 14px;
+}
 .hero p.lede{
   font-size:1.12rem;
   max-width:46ch;
@@ -156,6 +165,33 @@ nav .wrap{
   .spiral-path{ animation:none; stroke-dashoffset:0; }
   .spiral-seed{ animation:none; opacity:1; }
 }
+
+/* ---------- PROGRAM SUBPAGES ---------- */
+.program-hero{ background:var(--cream-1); padding:64px 0 76px; border-top:1px solid var(--paper-line); }
+.back-link{
+  display:inline-block; text-decoration:none; color:var(--ink-soft);
+  font-family:'IBM Plex Mono', monospace; font-size:0.8rem; letter-spacing:0.03em;
+  margin-bottom:28px; border-bottom:1px solid transparent; transition:color .2s, border-color .2s;
+}
+.back-link:hover{ color:var(--sage-700); border-color:var(--sage-700); }
+.program-hero .eyebrow{ display:block; margin-bottom:16px; }
+.program-hero h1{ font-size:clamp(2rem,4.4vw,3rem); line-height:1.12; margin-bottom:20px; max-width:20ch; }
+.program-hero p.lede{ color:var(--ink-soft); font-size:1.08rem; max-width:56ch; }
+.program-body{ background:var(--cream-0); padding:88px 0; }
+.program-body .cols{ display:grid; grid-template-columns:1.1fr 0.9fr; gap:56px; align-items:start; }
+.program-body p{ color:var(--ink-soft); font-size:1.02rem; max-width:56ch; }
+.program-body p + p{ margin-top:16px; }
+.program-circles{ display:flex; flex-direction:column; gap:24px; }
+.circle-item{
+  display:flex; gap:18px; align-items:flex-start;
+  background:rgba(38,36,31,0.03); border:1px solid var(--paper-line); border-radius:4px; padding:22px 22px;
+}
+.circle-item .n{
+  font-family:'Fraunces', serif; font-weight:700; font-size:1.6rem; color:var(--sage-700);
+  line-height:1; flex-shrink:0;
+}
+.circle-item h3{ font-size:1.05rem; margin-bottom:6px; }
+.circle-item p{ font-size:0.9rem; margin:0; max-width:none; }
 
 /* ---------- PROBLEMA (centros — sage track) ---------- */
 .problema{
@@ -266,6 +302,11 @@ nav .wrap{
   border-color:rgba(68,96,61,0.4);
   background:rgba(38,36,31,0.055);
 }
+.pillar-category{
+  font-family:'IBM Plex Mono', monospace;
+  font-size:0.62rem; letter-spacing:0.08em; text-transform:uppercase;
+  color:var(--ink-soft); margin-bottom:6px; display:block;
+}
 .pillar-tag{
   font-family:'IBM Plex Mono', monospace;
   font-size:0.66rem; letter-spacing:0.1em; text-transform:uppercase;
@@ -275,6 +316,31 @@ nav .wrap{
 .pillar-card h3{ font-size:1.32rem; margin-bottom:12px; line-height:1.25; }
 .pillar-card p{ color:var(--ink-soft); font-size:0.9rem; margin-bottom:20px; flex-grow:1; }
 .pillar-card .btn-ghost{ font-size:0.76rem; padding:0 16px; align-self:flex-start; }
+
+/* ---------- CTA LEAD (email capture) ---------- */
+.cta-lead{
+  background:var(--sage-700);
+  color:var(--cream-0);
+  padding:64px 0;
+  text-align:center;
+}
+.cta-lead .eyebrow{ color:var(--spark); display:block; margin-bottom:14px; }
+.cta-lead h2{ color:var(--cream-0); font-size:clamp(1.5rem,3vw,2.1rem); max-width:34ch; margin:0 auto 30px; }
+.lead-form{
+  display:flex; flex-direction:row; gap:14px; justify-content:center; align-items:stretch;
+  max-width:480px; margin:0 auto;
+}
+.lead-form input{
+  flex-grow:1;
+  background:rgba(251,248,242,0.1);
+  border:1px solid rgba(251,248,242,0.4);
+  border-radius:2px;
+  color:var(--cream-0);
+  padding:10px 14px;
+}
+.lead-form input::placeholder{ color:rgba(251,248,242,0.6); }
+.lead-form input:focus{ outline:2px solid var(--spark); outline-offset:2px; border-color:transparent; }
+.lead-form .btn-solid{ flex-shrink:0; border:none; cursor:pointer; }
 
 /* ---------- HABILIDADES (metodo academia) ---------- */
 .habilidades{ background:var(--sage-mist); padding:96px 0; }
@@ -415,6 +481,8 @@ footer p{ margin:0; font-size:0.82rem; color:var(--ink-soft); }
   .hab-layout{ grid-template-columns:1fr; }
   .problema .cols{ grid-template-columns:1fr; }
   .problema-empresas .cols{ grid-template-columns:1fr; }
+  .program-body .cols{ grid-template-columns:1fr; }
+  .lead-form{ flex-direction:column; }
   .hero .wrap{ grid-template-columns:1fr; }
   .spiral-figure{ max-width:280px; order:-1; }
   .stages{ grid-template-columns:1fr 1fr; }
